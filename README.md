@@ -1,4 +1,4 @@
-# 🛍️ AI Shopping Assistant (On-Device)
+# AI Shopping Assistant (On-Device)
 
 A lightweight, privacy-first shopping assistant powered by on-device AI.  
 Chat, compare products, and analyze images — all without sending data to the cloud.
